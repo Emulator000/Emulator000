@@ -37,15 +37,10 @@
 
 I don't type code by hand anymore. Every change goes through the same steps, and I decide what ships.
 
-```mermaid
-flowchart LR
-  spec["Spec<br/>what and why,<br/>what done looks like"] --> plan["Plan<br/>small steps,<br/>each with its test"]
-  plan --> build["Implementation<br/>agents write the code<br/>and the tests"]
-  build --> review["Review<br/>an agent first,<br/>then me"]
-  review --> e2e["Scenarios<br/>end-to-end tests<br/>on the real build"]
-  e2e --> gate["Feature gate<br/>merged isn't<br/>released"]
-  gate --> ci["CI/CD<br/>same checks<br/>on every push"]
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/flow-dark.svg">
+  <img alt="Spec, plan, implementation, review, end-to-end scenarios, feature gate, CI/CD" src="assets/flow-light.svg">
+</picture>
 
 The same setup works for a whole team: shared skills for specs, plans and implementation phases, hybrid code reviews, unit tests written by agents, end-to-end scenarios, feature gates, CI/CD pipelines, and a local setup that's the same on every machine.
 

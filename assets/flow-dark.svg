@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="834" height="132" viewBox="0 0 834 132" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+<rect x="2.5" y="4.5" width="109" height="123" rx="10" fill="#1D1C22" stroke="#3b3a42"/>
+<text x="13" y="26" font-size="11" fill="#7fc4a4" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">1</text>
+<text x="13" y="48" font-size="12.5" font-weight="600" fill="#e8e6e1">Spec</text>
+<text x="13" y="70" font-size="11" fill="#a8a6a0">what and why,</text>
+<text x="13" y="86" font-size="11" fill="#a8a6a0">what done</text>
+<text x="13" y="102" font-size="11" fill="#a8a6a0">looks like</text>
+<path d="M114.5 61.5 L119.0 66.0 L114.5 70.5" fill="none" stroke="#7fc4a4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="122.5" y="4.5" width="109" height="123" rx="10" fill="#1D1C22" stroke="#3b3a42"/>
+<text x="133" y="26" font-size="11" fill="#7fc4a4" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">2</text>
+<text x="133" y="48" font-size="12.5" font-weight="600" fill="#e8e6e1">Plan</text>
+<text x="133" y="70" font-size="11" fill="#a8a6a0">small steps,</text>
+<text x="133" y="86" font-size="11" fill="#a8a6a0">each with</text>
+<text x="133" y="102" font-size="11" fill="#a8a6a0">its test</text>
+<path d="M234.5 61.5 L239.0 66.0 L234.5 70.5" fill="none" stroke="#7fc4a4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="242.5" y="4.5" width="109" height="123" rx="10" fill="#1D1C22" stroke="#3b3a42"/>
+<text x="253" y="26" font-size="11" fill="#7fc4a4" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">3</text>
+<text x="253" y="48" font-size="12.5" font-weight="600" fill="#e8e6e1">Implementation</text>
+<text x="253" y="70" font-size="11" fill="#a8a6a0">agents write</text>
+<text x="253" y="86" font-size="11" fill="#a8a6a0">the code and</text>
+<text x="253" y="102" font-size="11" fill="#a8a6a0">the tests</text>
+<path d="M354.5 61.5 L359.0 66.0 L354.5 70.5" fill="none" stroke="#7fc4a4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="362.5" y="4.5" width="109" height="123" rx="10" fill="#1D1C22" stroke="#3b3a42"/>
+<text x="373" y="26" font-size="11" fill="#7fc4a4" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">4</text>
+<text x="373" y="48" font-size="12.5" font-weight="600" fill="#e8e6e1">Review</text>
+<text x="373" y="70" font-size="11" fill="#a8a6a0">an agent first,</text>
+<text x="373" y="86" font-size="11" fill="#a8a6a0">then me</text>
+<path d="M474.5 61.5 L479.0 66.0 L474.5 70.5" fill="none" stroke="#7fc4a4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="482.5" y="4.5" width="109" height="123" rx="10" fill="#1D1C22" stroke="#3b3a42"/>
+<text x="493" y="26" font-size="11" fill="#7fc4a4" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">5</text>
+<text x="493" y="48" font-size="12.5" font-weight="600" fill="#e8e6e1">Scenarios</text>
+<text x="493" y="70" font-size="11" fill="#a8a6a0">end-to-end tests</text>
+<text x="493" y="86" font-size="11" fill="#a8a6a0">on the real</text>
+<text x="493" y="102" font-size="11" fill="#a8a6a0">build</text>
+<path d="M594.5 61.5 L599.0 66.0 L594.5 70.5" fill="none" stroke="#7fc4a4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="602.5" y="4.5" width="109" height="123" rx="10" fill="#1D1C22" stroke="#3b3a42"/>
+<text x="613" y="26" font-size="11" fill="#7fc4a4" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">6</text>
+<text x="613" y="48" font-size="12.5" font-weight="600" fill="#e8e6e1">Feature gate</text>
+<text x="613" y="70" font-size="11" fill="#a8a6a0">merged isn't</text>
+<text x="613" y="86" font-size="11" fill="#a8a6a0">released yet</text>
+<path d="M714.5 61.5 L719.0 66.0 L714.5 70.5" fill="none" stroke="#7fc4a4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="722.5" y="4.5" width="109" height="123" rx="10" fill="#1D1C22" stroke="#3b3a42"/>
+<text x="733" y="26" font-size="11" fill="#7fc4a4" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">7</text>
+<text x="733" y="48" font-size="12.5" font-weight="600" fill="#e8e6e1">CI/CD</text>
+<text x="733" y="70" font-size="11" fill="#a8a6a0">the same checks</text>
+<text x="733" y="86" font-size="11" fill="#a8a6a0">on every push</text>
+</svg>
