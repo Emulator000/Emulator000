@@ -23,7 +23,7 @@
 
 ## What I'm building
 
-| | |
+| Project | What it is |
 |---|---|
 | [**DriftEngine**](https://github.com/drftrun/driftengine) | A 3D engine for the web in strict TypeScript: WebGPU first and WebGL2 when it has to, with physics, animation, audio, rollback netcode and an editor. |
 | [**DriftScript**](https://github.com/drftrun/driftscript) | A small, strict, hot-reloadable scripting language for 3D engines. |
@@ -51,7 +51,7 @@ The same setup works for a whole team: shared skills for specs, plans and implem
 
 ## What I work with
 
-| | |
+| Area | Tools |
 |---|---|
 | **Languages** | ![Rust](badges/rust.svg) ![TypeScript](badges/typescript.svg) ![JavaScript](badges/javascript.svg) ![C++](badges/cpp.svg) ![C](badges/c.svg) ![Python](badges/python.svg) ![PHP](badges/php.svg) ![Elixir](badges/elixir.svg) ![Elm](badges/elm.svg) ![Java](badges/java.svg) |
 | **AI** | ![PyTorch](badges/pytorch.svg) ![Hugging Face](badges/hugging-face.svg) ![WebAssembly](badges/on-device-models.svg) ![Claude Code](badges/claude-code.svg) ![Codex](badges/codex.svg) |
@@ -61,9 +61,6 @@ The same setup works for a whole team: shared skills for specs, plans and implem
 
 ## Stats
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Emulator000&theme=nord_bright" alt="Contributions">
-</p>
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Emulator000&theme=nord_bright" alt="Stats" height="160">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Emulator000&theme=nord_bright" alt="Languages" height="160">
